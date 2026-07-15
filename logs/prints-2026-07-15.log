@@ -1,0 +1,6 @@
+07:34:46.595 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - Reached Method
+07:34:50.566 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - Laucnged Url
+07:34:50.617 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - Window Maximized
+07:34:52.194 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - Clicked on Profile
+07:34:52.229 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - User is on Login Page
+07:34:52.437 [main] INFO  stepDefinitions.A_LoginFunctionalityStep - Enter UserName as habalmanikrao@gmail.comand Password as Manik@7411
